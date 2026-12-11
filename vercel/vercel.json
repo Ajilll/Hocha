@@ -4,11 +4,11 @@
   "rewrites": [
     {
       "source": "/",
-      "destination": "https://backend-hocha.example/"
+      "destination": "hocha-5ok38y0w.back4.app"
     },
     {
       "source": "/:path*",
-      "destination": "https://backend-hocha.example/:path*"
+      "destination": "hocha-5ok38y0w.back4.app/:path*"
     }
   ]
 }
